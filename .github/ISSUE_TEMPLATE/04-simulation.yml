@@ -1,0 +1,31 @@
+name: "Simulation suggestion · اقتراح لمحاكاة"
+description: "Improve a model or explain a confusing state. اقترح تحسيناً أو أشر إلى حالة مربكة."
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in English or Arabic. Reports are public. Omit flags, solutions, personal data, keys and attachments containing private material. Keep sensitive security reports out of public issues.
+
+        اكتب بالعربية أو الإنجليزية. البلاغات علنية. احذف الأعلام والحلول والبيانات الشخصية والمفاتيح والمرفقات الخاصة. لا تنشر تفاصيل أمنية حسّاسة هنا.
+  - type: input
+    id: location
+    attributes:
+      label: "Page or lesson · الصفحة أو الدرس"
+      description: "Give the title or route only. اذكر العنوان أو مسار الصفحة فقط."
+      placeholder: "#inside/learn-asm-byte"
+    validations:
+      required: true
+  - type: textarea
+    id: state
+    attributes:
+      label: "Model and starting state · النموذج وحالة البداية"
+      description: "Name the model, inputs, selected component and step. اذكر اسم النموذج والمدخلات والعنصر المختار والخطوة."
+    validations:
+      required: true
+  - type: textarea
+    id: improvement
+    attributes:
+      label: "Expected behavior or learning goal · السلوك المتوقّع أو هدف التعلّم"
+      description: "Which change would make the idea easier to understand? ما التغيير الذي يسهّل فهم الفكرة؟"
+    validations:
+      required: true

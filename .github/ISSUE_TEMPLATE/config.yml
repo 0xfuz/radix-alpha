@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Private security report · بلاغ أمني خاص"
+    url: https://github.com/0xfuz/radix-alpha/security/advisories/new
+    about: "Use private reporting for security concerns. أرسل المخاوف الأمنية عبر القناة الخاصة."

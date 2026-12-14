@@ -1,0 +1,31 @@
+name: "Lesson correction · تصحيح درس"
+description: "Report a factual error or a missing explanation. أبلغ عن خطأ علمي أو شرح ناقص."
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in English or Arabic. Reports are public. Omit flags, solutions, personal data, keys and attachments containing private material. Keep sensitive security reports out of public issues.
+
+        اكتب بالعربية أو الإنجليزية. البلاغات علنية. احذف الأعلام والحلول والبيانات الشخصية والمفاتيح والمرفقات الخاصة. لا تنشر تفاصيل أمنية حسّاسة هنا.
+  - type: input
+    id: location
+    attributes:
+      label: "Page or lesson · الصفحة أو الدرس"
+      description: "Give the title or route only. اذكر العنوان أو مسار الصفحة فقط."
+      placeholder: "#inside/learn-asm-byte"
+    validations:
+      required: true
+  - type: textarea
+    id: passage
+    attributes:
+      label: "Which step or sentence is unclear? · ما الخطوة أو العبارة غير الواضحة؟"
+      description: "Include a short quotation or the example name. اذكر عبارة قصيرة أو اسم المثال."
+    validations:
+      required: true
+  - type: textarea
+    id: revision
+    attributes:
+      label: "Suggested correction · التصحيح المقترح"
+      description: "Explain the expected result or the missing prerequisite. Add a public source if available. وضّح النتيجة المتوقعة أو المفهوم الناقص وأرفق مرجعاً إن وجد."
+    validations:
+      required: true

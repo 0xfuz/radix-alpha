@@ -1,0 +1,31 @@
+name: "Lab or challenge · مختبر أو تحدٍّ"
+description: "Report an unclear lab step, download or grading problem. أبلغ عن صعوبة في خطوة أو تنزيل أو تحقّق."
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in English or Arabic. Reports are public. Omit flags, solutions, personal data, keys and attachments containing private material. Keep sensitive security reports out of public issues.
+
+        اكتب بالعربية أو الإنجليزية. البلاغات علنية. احذف الأعلام والحلول والبيانات الشخصية والمفاتيح والمرفقات الخاصة. لا تنشر تفاصيل أمنية حسّاسة هنا.
+  - type: input
+    id: location
+    attributes:
+      label: "Page or lesson · الصفحة أو الدرس"
+      description: "Give the title or route only. اذكر العنوان أو مسار الصفحة فقط."
+      placeholder: "#inside/learn-asm-byte"
+    validations:
+      required: true
+  - type: textarea
+    id: stage
+    attributes:
+      label: "Lab or challenge and stage · الاسم والمرحلة"
+      description: "Name the original RADIX package and step. Mention the tool version if useful. اذكر اسم حزمة راديكس والخطوة وإصدار الأداة إن لزم."
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: "What blocked you? · أين توقّفت؟"
+      description: "Describe the expected and observed behavior without a solution, flag, digest or binary. صف المتوقع وما حدث دون حل أو عَلَم أو بصمة أو ملف تنفيذي."
+    validations:
+      required: true

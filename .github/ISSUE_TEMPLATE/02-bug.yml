@@ -1,0 +1,38 @@
+name: "Technical bug · مشكلة تقنية"
+description: "Report a reproducible problem in RADIX. صف مشكلة قابلة للتكرار في راديكس."
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in English or Arabic. Reports are public. Omit flags, solutions, personal data, keys and attachments containing private material. Keep sensitive security reports out of public issues.
+
+        اكتب بالعربية أو الإنجليزية. البلاغات علنية. احذف الأعلام والحلول والبيانات الشخصية والمفاتيح والمرفقات الخاصة. لا تنشر تفاصيل أمنية حسّاسة هنا.
+  - type: input
+    id: location
+    attributes:
+      label: "Page or lesson · الصفحة أو الدرس"
+      description: "Give the title or route only. اذكر العنوان أو مسار الصفحة فقط."
+      placeholder: "#inside/learn-asm-byte"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce · خطوات التكرار"
+      description: "Start from the page above. List actions in order. ابدأ من الصفحة أعلاه واذكر الخطوات بالترتيب."
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: "Expected and actual result · النتيجة المتوقّعة والفعلية"
+      description: "What happened instead? Describe any visible message. ماذا حدث؟ اذكر أي رسالة ظهرت."
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: "Browser and device · المتصفّح والجهاز"
+      description: "Include version, operating system and approximate screen size. اذكر الإصدار والنظام وحجم الشاشة التقريبي."
+    validations:
+      required: true

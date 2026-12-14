@@ -1,0 +1,31 @@
+name: "Language improvement · تحسين الصياغة"
+description: "Improve Arabic, English or reading direction. حسّن العربية أو الإنجليزية أو اتجاه القراءة."
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in English or Arabic. Reports are public. Omit flags, solutions, personal data, keys and attachments containing private material. Keep sensitive security reports out of public issues.
+
+        اكتب بالعربية أو الإنجليزية. البلاغات علنية. احذف الأعلام والحلول والبيانات الشخصية والمفاتيح والمرفقات الخاصة. لا تنشر تفاصيل أمنية حسّاسة هنا.
+  - type: input
+    id: location
+    attributes:
+      label: "Page or lesson · الصفحة أو الدرس"
+      description: "Give the title or route only. اذكر العنوان أو مسار الصفحة فقط."
+      placeholder: "#inside/learn-asm-byte"
+    validations:
+      required: true
+  - type: textarea
+    id: original
+    attributes:
+      label: "Current wording · النص الحالي"
+      description: "Quote only the affected phrase and identify the language. اقتبس العبارة المعنيّة فقط وحدّد اللغة."
+    validations:
+      required: true
+  - type: textarea
+    id: proposed
+    attributes:
+      label: "Your suggestion · اقتراحك"
+      description: "Suggest a clearer translation or describe a direction issue. اقترح صياغة أوضح أو صف مشكلة في اتجاه النص."
+    validations:
+      required: true
